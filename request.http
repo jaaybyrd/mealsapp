@@ -1,5 +1,14 @@
-### GET request to example server
-GET https://examples.http-client.intellij.net/get
-    ?generated-in=IntelliJ IDEA
+### Create a user
+POST http://localhost:8080/api/user/createUser
+Content-Type: application/json
 
-###
+{
+  "payload": {
+    "name": "Jaylen",
+    "email": "jaylen@example.com",
+    "password": "test123",
+    "height": 72,
+    "startingWeight": 219,
+    "goalWeight": 180
+  }
+}

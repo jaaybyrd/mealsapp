@@ -1,4 +1,4 @@
-package org.example.mealsapp.domain.model;
+package org.example.mealsapp.domain;
 
 public class Meal {
 }
