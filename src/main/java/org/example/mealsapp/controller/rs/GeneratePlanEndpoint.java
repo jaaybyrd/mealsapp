@@ -1,4 +1,4 @@
-package org.example.mealsapp.controller;
+package org.example.mealsapp.controller.rs;
 
 import org.example.mealsapp.domain.generateplanresponse.model.GeneratePlanResponse;
 import org.example.mealsapp.domain.groceryitem.model.GroceryItem;
@@ -9,9 +9,9 @@ import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
 
-public class MeanPlanController {
+public class GeneratePlanEndpoint {
     @RestController
-    @RequestMapping(value = "mealPlanner")
+    @RequestMapping(value = "api/mealPlanner")
     public static class MealPlanController {
         @PostMapping(value = "/generatePlan")
         public GeneratePlanResponse generatePlan(@RequestBody List<GroceryItem> groceryItems) {

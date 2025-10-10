@@ -1,4 +1,4 @@
-package org.example.mealsapp.manager.test;
+package org.example.mealsapp.test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
