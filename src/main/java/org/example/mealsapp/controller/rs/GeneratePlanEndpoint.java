@@ -1,6 +1,6 @@
 package org.example.mealsapp.controller.rs;
 
-import org.example.mealsapp.domain.generateplanresponse.model.GeneratePlanResponse;
+import org.example.mealsapp.dtos.mealplan.generateplanresponse.model.GeneratePlanResponse;
 import org.example.mealsapp.domain.groceryitem.model.GroceryItem;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;

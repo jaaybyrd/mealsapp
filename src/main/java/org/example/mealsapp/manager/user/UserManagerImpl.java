@@ -1,9 +1,9 @@
 package org.example.mealsapp.manager.user;
 
 import org.example.mealsapp.domain.user.manager.UserManager;
-import org.example.mealsapp.domain.user.model.CreateUserRequest;
-import org.example.mealsapp.domain.user.model.CreateUserResponse;
 import org.example.mealsapp.domain.user.model.User;
+import org.example.mealsapp.dtos.user.CreateUserRequest;
+import org.example.mealsapp.dtos.user.CreateUserResponse;
 import org.example.mealsapp.mapper.user.UserMapper;
 import org.example.mealsapp.repository.user.UserRepository;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -22,8 +22,10 @@ public class UserManagerImpl implements UserManager {
     }
 
     @Override
-    public CreateUserResponse createUser(CreateUserRequest user) {
+    public CreateUserResponse createUser(CreateUserRequest request) {
+        User createdUser = userMapper.toCreatedUser(request);
 
-        return null;
+        return userMapper.toCreateUserResponse(createdUser);
     }
+
 }

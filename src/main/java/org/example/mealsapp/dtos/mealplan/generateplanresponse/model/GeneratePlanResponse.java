@@ -1,4 +1,4 @@
-package org.example.mealsapp.domain.generateplanresponse.model;
+package org.example.mealsapp.dtos.mealplan.generateplanresponse.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
