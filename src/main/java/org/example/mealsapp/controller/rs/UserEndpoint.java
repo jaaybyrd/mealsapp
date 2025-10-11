@@ -1,13 +1,13 @@
 package org.example.mealsapp.controller.rs;
 
-import org.example.mealsapp.controller.rs.base.BaseRequest;
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import org.example.mealsapp.controller.rs.base.BaseResponse;
-import org.example.mealsapp.controller.rs.base.ResponseImpl;
 import org.example.mealsapp.domain.user.manager.UserManager;
-import org.example.mealsapp.domain.user.model.CreateUserRequest;
-import org.example.mealsapp.domain.user.model.CreateUserResponse;
-import org.example.mealsapp.domain.user.model.User;
+import org.example.mealsapp.dtos.user.CreateUserRequest;
+import org.example.mealsapp.dtos.user.CreateUserResponse;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -16,6 +16,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/api/user")
+@Tag(name = "User Endpoint", description = "Endpoint for user operations")
 public class UserEndpoint {
     public final UserManager userManager;
 
@@ -23,7 +24,8 @@ public class UserEndpoint {
         this.userManager = userManager;
     }
 
-    @PostMapping(value="/createUser")
+    @PostMapping(value="/createUser", consumes = MediaType.APPLICATION_JSON_VALUE, produces = MediaType.APPLICATION_JSON_VALUE)
+    @Operation(summary = "Create User", description = "Creates a new user in the system")
     public ResponseEntity<BaseResponse<CreateUserResponse>> createUser(@RequestBody CreateUserRequest request) {
         try {
             CreateUserResponse createdUser = userManager.createUser(request);

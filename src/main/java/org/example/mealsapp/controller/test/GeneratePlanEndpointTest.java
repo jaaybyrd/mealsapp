@@ -1,13 +1,5 @@
 package org.example.mealsapp.controller.test;
 
-import org.example.mealsapp.domain.generateplanrequest.model.GeneratePlanRequest;
-import org.example.mealsapp.domain.groceryitem.model.GroceryItem;
-import org.junit.Test;
-
-import java.util.List;
-
-import static org.junit.Assert.*;
-
 public class GeneratePlanEndpointTest {
 /*    @Test
     public void testGeneratePlanEndpoint() {
